@@ -1,0 +1,9 @@
+{
+  "users": [
+    {
+      "email": "email1@mail.ru",
+      "password": "$2a$10$xsV3F4zOsRqjh3/5lawPXec5yWaWMeuKtHiYeUq2wuUI93qTitLay",
+      "id": 1
+    }
+  ]
+}
